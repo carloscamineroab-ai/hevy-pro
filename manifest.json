@@ -1,0 +1,17 @@
+{
+  "name": "HevyPro Offline",
+  "short_name": "HevyPro",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0e14",
+  "theme_color": "#0b0e14",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='110' fill='%231d80f2'/%3E%3Cpath d='M130 210h40v92h-40zm212 0h40v92h-40zM90 230h30v52H90zm302 0h30v52h-30zM170 244h172v24H170z' fill='%23ffffff'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
